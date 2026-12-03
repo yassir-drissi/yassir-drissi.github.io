@@ -272,6 +272,17 @@ export const raceflow: Project = {
   ],
   stack: ['Kafka', 'Spark', 'Airflow', 'XGBoost', 'MLflow', 'Streamlit', 'Prometheus', 'Grafana', 'Docker', 'GitHub Actions'],
   links: {},
+  images: [
+    {
+      src: '/images/projets/raceflow-pilotes.webp',
+      width: 1160,
+      height: 531,
+      alt: {
+        fr: "Dashboard Streamlit RaceFlow : statistiques des pilotes par saison (victoires, podiums, poles, positions moyennes)",
+        en: "RaceFlow Streamlit dashboard: driver statistics per season (wins, podiums, poles, average positions)",
+      },
+    },
+  ],
   details: {
     problem: {
       fr: "La Formule 1 publie des données propres et historisées, et la question est simple à poser : qui va gagner dimanche ? RaceFlow collecte les résultats et les qualifications, les fait passer par un pipeline streaming puis batch, et compare un modèle à la référence la plus simple : « le poleman gagne ».",
@@ -351,6 +362,26 @@ export const meteo: Project = {
   },
   stack: ['Python', 'pandas', 'Airflow', 'Medallion', 'OpenWeather API', 'Chart.js'],
   links: {},
+  images: [
+    {
+      src: '/images/projets/meteo-dashboard.webp',
+      width: 1440,
+      height: 900,
+      alt: {
+        fr: "Dashboard Météo Maroc : meilleure destination du jour (Tanger, 80,08/100) et classement des 4 villes",
+        en: "Morocco weather dashboard: best destination of the day (Tangier, 80.08/100) and ranking of the 4 cities",
+      },
+    },
+    {
+      src: '/images/projets/meteo-graphiques.webp',
+      width: 1440,
+      height: 450,
+      alt: {
+        fr: "Score météo par ville et décomposition des sous-scores (température, humidité, vent, ciel)",
+        en: "Weather score per city and sub-score breakdown (temperature, humidity, wind, sky)",
+      },
+    },
+  ],
   details: {
     // Sources : config.py, ingestion.py, transform_gold.py, generate_dashboard.py, weather_dag.py et data/gold/ranking.csv (projet_meteo.zip).
     problem: {

@@ -26,6 +26,26 @@ export const project: Project = {
   ],
   stack: ['Lee-Carter', 'CBD', 'APC', 'Random Forest', 'XGBoost'],
   links: {},
+  images: [
+    {
+      src: '/images/projets/longevite-provisions.webp',
+      width: 1600,
+      height: 793,
+      alt: {
+        fr: "Écart de provisions entre table statique et table dynamique : +5,22 % en 2030 jusqu'à +14,43 % en 2060",
+        en: "Reserve gap between static and dynamic tables: +5.22% in 2030 up to +14.43% in 2060",
+      },
+    },
+    {
+      src: '/images/projets/longevite-projections.webp',
+      width: 1600,
+      height: 793,
+      alt: {
+        fr: "Projections Lee-Carter : indice temporel projeté et espérance de vie avec intervalles de confiance à 95 %",
+        en: "Lee-Carter projections: projected time index and life expectancy with 95% confidence intervals",
+      },
+    },
+  ],
   details: {
     problem: {
       fr: "Un assureur qui verse des rentes viagères s'expose au risque que ses assurés vivent plus longtemps que prévu. Une table de mortalité statique sous-estime ce risque : il fallait quantifier l'écart de provisions sur un portefeuille concret.",

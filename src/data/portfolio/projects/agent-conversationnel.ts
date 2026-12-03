@@ -25,6 +25,26 @@ export const project: Project = {
     en: 'On 60 scenarios: ReAct passed 37 (4.8 s on average) versus 34 for plan-then-execute (7.6 s).',
   },
   stack: ['Python', 'FastAPI', 'LangGraph', 'Ollama', 'SQLite', 'React', 'TypeScript', 'Tailwind CSS', 'pytest'],
+  images: [
+    {
+      src: '/images/projets/agent-conversation.webp',
+      width: 1280,
+      height: 631,
+      alt: {
+        fr: "Interface de l'agent : question sur l'emploi du temps, réponse et trace des outils appelés (architecture ReAct)",
+        en: "Agent interface: timetable question, answer and trace of the tools called (ReAct architecture)",
+      },
+    },
+    {
+      src: '/images/projets/agent-evaluation.webp',
+      width: 1280,
+      height: 631,
+      alt: {
+        fr: "Page Évaluation : comparaison ReAct contre « plan puis exécution » sur 60 scénarios",
+        en: "Evaluation page: ReAct versus plan-then-execute over 60 scenarios",
+      },
+    },
+  ],
   details: {
     problem: {
       fr: "Un agent qui agit (réserver, annuler, envoyer) doit choisir le bon outil, refuser le hors-périmètre et demander confirmation avant d'agir.",

@@ -64,6 +64,12 @@ export const events: PortfolioEvent[] = [
       fr: 'Sept sessions de la Morocco Microsoft Community : Copilot Studio, GitHub Copilot, agents IA, Microsoft Foundry Agent Service et MCP.',
       en: 'Seven sessions by the Morocco Microsoft Community: Copilot Studio, GitHub Copilot, AI agents, Microsoft Foundry Agent Service and MCP.',
     },
+    images: [
+      { file: "microsoft-tech-day-2026-1.jpg", alt: { fr: "Les intervenants de la Morocco Microsoft Community sur scène au Microsoft Tech Day, EHEI Oujda", en: "Morocco Microsoft Community speakers on stage at Microsoft Tech Day, EHEI Oujda" }, position: "center 40%" },
+      { file: "microsoft-tech-day-2026-2.jpg", alt: { fr: "Session sur la GitHub Copilot App pendant le Microsoft Tech Day", en: "GitHub Copilot App session during Microsoft Tech Day" } },
+      { file: "microsoft-tech-day-2026-3.jpg", alt: { fr: "Yassir Drissi avec deux intervenants de la Morocco Microsoft Community", en: "Yassir Drissi with two Morocco Microsoft Community speakers" } },
+      { file: "microsoft-tech-day-2026-4.jpg", alt: { fr: "Yassir Drissi au Microsoft Tech Day, EHEI Oujda", en: "Yassir Drissi at Microsoft Tech Day, EHEI Oujda" } },
+    ],
   },
   {
     id: 'forum-emsi-2026',
@@ -78,6 +84,11 @@ export const events: PortfolioEvent[] = [
       fr: 'Accueil des entreprises, orientation des étudiants et coordination sur place. Interviewé par SNRTnews et Pulse News sur ce que le forum apporte aux étudiants.',
       en: 'Welcomed companies, guided students and coordinated on site. Interviewed by SNRTnews and Pulse News about what the forum brings students.',
     },
+    images: [
+      { file: "forum-emsi-2026-1.jpg", alt: { fr: "Yassir Drissi interviewé par la presse pendant le 12e Forum EMSI Entreprises", en: "Yassir Drissi interviewed by the press at the 12th EMSI Companies Forum" }, position: "center 35%" },
+      { file: "forum-emsi-2026-2.jpg", alt: { fr: "Interview filmée pendant le Forum EMSI Entreprises", en: "Filmed interview during the EMSI Companies Forum" } },
+      { file: "forum-emsi-2026-3.jpg", alt: { fr: "Extrait du reportage d'Al Aoula (SNRT) sur le 12e Forum EMSI Entreprises", en: "Still from the Al Aoula (SNRT) report on the 12th EMSI Companies Forum" } },
+    ],
   },
   {
     id: 'engitalks-ep01',
