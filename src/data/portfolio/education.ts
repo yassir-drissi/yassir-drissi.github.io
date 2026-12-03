@@ -61,6 +61,13 @@ export const certifications = allCertifications.filter((c) => !isTodo(c.name));
 
 /** Formations complémentaires (cours en ligne), hors décompte des certifications. */
 export const complementaryTraining: Array<{ name: string; issuer: string; year: string; post?: string }> = [
+  { name: 'Développer des agents IA sur Azure (trophée, parcours)', issuer: 'Microsoft Learn', year: '2026' },
+  { name: 'Développer des applications IA génératives dans Azure (trophée, parcours)', issuer: 'Microsoft Learn', year: '2026' },
+  { name: 'Develop AI agents on Azure (badge, cours)', issuer: 'Microsoft Learn', year: '2026' },
+  { name: 'Introduction to Big Data', issuer: 'UC San Diego · Coursera', year: '2026' },
+  { name: 'Agile Project Management', issuer: 'Google · Coursera', year: '2026' },
+  { name: 'React Native', issuer: 'Meta · Coursera', year: '2025' },
+  { name: 'React Basics', issuer: 'Meta · Coursera', year: '2025' },
   {
     name: 'Python for Data Science, AI & Development',
     issuer: 'IBM · Coursera',
