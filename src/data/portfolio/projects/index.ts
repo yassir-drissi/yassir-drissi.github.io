@@ -12,6 +12,7 @@ import { project as ragCv } from './rag-cv';
 import { project as sentiment } from './sentiment-avis';
 import { project as parking } from './parking-iot';
 import { project as prixImmobilier } from './prix-immobilier';
+import { project as agent } from './agent-conversationnel';
 import { alzheimer, crimewatch, raceflow, meteo, monAnnonce } from './a-completer';
 
 export * from './types';
@@ -19,6 +20,7 @@ export * from './types';
 /** Tous les projets, brouillons compris. */
 export const allProjects: Project[] = [
   cimentsEye,
+  agent,
   ePress,
   scoringCredit,
   risqueLongevite,

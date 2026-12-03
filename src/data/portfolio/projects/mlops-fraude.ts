@@ -67,6 +67,7 @@ export const project: Project = {
         'Référence manuelle : Random Forest de 500 arbres, profondeur 16',
         'Enregistrement des deux modèles dans le MLflow Model Registry et promotion par alias « production »',
         'Service REST via MLflow et client externe : 200 appels chronométrés, médiane et p95',
+        'API FastAPI conteneurisée avec Docker et sécurisée : HTTPS, clé d’API, validation des entrées, limite de débit, utilisateur sans privilèges (dépôt mlops-tp9-api)',
         'Second dépôt (fraude-prefect-ci) : pipeline DVC, flow Prefect, planification et CI GitHub',
       ],
       en: [
@@ -74,6 +75,7 @@ export const project: Project = {
         'Manual baseline: Random Forest with 500 trees, depth 16',
         'Both models registered in the MLflow Model Registry and promoted with a “production” alias',
         'REST serving through MLflow and an external client: 200 timed calls, median and p95',
+        'Dockerised, hardened FastAPI service: HTTPS, API key, input validation, rate limiting, non-root user (mlops-tp9-api repository)',
         'Second repository (fraude-prefect-ci): DVC pipeline, Prefect flow, scheduling and GitHub CI',
       ],
     },

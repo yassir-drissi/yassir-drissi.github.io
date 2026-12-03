@@ -53,6 +53,33 @@ export const ENGITALKS_EPISODE_URL = 'https://open.spotify.com/episode/2vKsr4sR0
 
 export const events: PortfolioEvent[] = [
   {
+    id: 'microsoft-tech-day-2026',
+    title: { fr: 'Microsoft Tech Day · EHEI Oujda', en: 'Microsoft Tech Day · EHEI Oujda' },
+    date: { fr: '26 novembre 2026', en: '26 November 2026' },
+    sortDate: '2026-11-26',
+    place: { fr: 'EHEI, Oujda', en: 'EHEI, Oujda' },
+    role: { fr: 'Participant', en: 'Participant' },
+    icon: 'windows-logo',
+    takeaway: {
+      fr: 'Sept sessions de la Morocco Microsoft Community : Copilot Studio, GitHub Copilot, agents IA, Microsoft Foundry Agent Service et MCP.',
+      en: 'Seven sessions by the Morocco Microsoft Community: Copilot Studio, GitHub Copilot, AI agents, Microsoft Foundry Agent Service and MCP.',
+    },
+  },
+  {
+    id: 'forum-emsi-2026',
+    title: { fr: '12e Forum EMSI Entreprises', en: '12th EMSI Companies Forum' },
+    date: { fr: '20 novembre 2026', en: '20 November 2026' },
+    sortDate: '2026-11-20',
+    place: { fr: 'EMSI Rabat', en: 'EMSI Rabat' },
+    role: { fr: "Comité d'organisation (Ambassadeur Career Center EMSI)", en: 'Organising committee (EMSI Career Center Ambassador)' },
+    icon: 'calendar-check',
+    badge: { label: { fr: 'Organisation', en: 'Organisation' }, icon: 'calendar-check' },
+    takeaway: {
+      fr: 'Accueil des entreprises, orientation des étudiants et coordination sur place. Interviewé par SNRTnews et Pulse News sur ce que le forum apporte aux étudiants.',
+      en: 'Welcomed companies, guided students and coordinated on site. Interviewed by SNRTnews and Pulse News about what the forum brings students.',
+    },
+  },
+  {
     id: 'engitalks-ep01',
     title: {
       fr: 'Podcast EngiTalks · Épisode 1 : « Cybersécurité avec Rachid BAARBI »',
