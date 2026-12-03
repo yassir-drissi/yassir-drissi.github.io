@@ -24,6 +24,15 @@ export const project: Project = {
   links: { code: 'https://github.com/yassir-drissi/RAG_Chatbot' },
   images: [
     {
+      src: '/images/projets/chatbot-rag-cv-cover.webp',
+      width: 1600,
+      height: 900,
+      alt: {
+        fr: "Visuel de présentation : CHATBOT RAG (Poser une question sur le CV)",
+        en: "Project overview visual: CHATBOT RAG (screens: Poser une question sur le CV)",
+      },
+    },
+    {
       src: '/images/projets/rag-cv-demo.webp',
       width: 1600,
       height: 774,

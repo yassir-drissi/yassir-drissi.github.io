@@ -28,6 +28,15 @@ export const project: Project = {
   links: { code: 'https://github.com/yassir-drissi/Analyse_Sentiments_Avis_Clients' },
   images: [
     {
+      src: '/images/projets/analyse-sentiments-avis-cover.webp',
+      width: 1600,
+      height: 900,
+      alt: {
+        fr: "Visuel de présentation : ANALYSE DE SENTIMENTS (Matrice de confusion, Nuage de mots négatifs)",
+        en: "Project overview visual: ANALYSE DE SENTIMENTS (screens: Matrice de confusion, Nuage de mots négatifs)",
+      },
+    },
+    {
       src: '/images/projets/sentiment-matrice.webp',
       width: 499,
       height: 375,

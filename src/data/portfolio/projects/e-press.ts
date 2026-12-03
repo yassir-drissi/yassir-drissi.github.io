@@ -35,6 +35,15 @@ export const project: Project = {
   // Photos du post LinkedIn (juillet 2026).
   images: [
     {
+      src: '/images/projets/e-press-cover.webp',
+      width: 1600,
+      height: 900,
+      alt: {
+        fr: "Visuel de présentation : E-PRESS (Rapport de PFA, Présentation de la plateforme)",
+        en: "Project overview visual: E-PRESS (screens: Rapport de PFA, Présentation de la plateforme)",
+      },
+    },
+    {
       file: "e-press-2.jpg",
       alt: { fr: "Séance de présentation des projets de fin d’année", en: "Final-year project presentation session" },
     },

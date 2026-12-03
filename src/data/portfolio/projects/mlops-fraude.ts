@@ -34,6 +34,15 @@ export const project: Project = {
   links: { code: 'https://github.com/yassir-drissi/fraud-detection-automl-serving' },
   images: [
     {
+      src: '/images/projets/mlops-detection-fraude-cover.webp',
+      width: 1600,
+      height: 900,
+      alt: {
+        fr: "Visuel de présentation : MLOPS · FRAUDE (Comparaison des runs, Model Registry)",
+        en: "Project overview visual: MLOPS · FRAUDE (screens: Comparaison des runs, Model Registry)",
+      },
+    },
+    {
       src: '/images/projets/mlops-mlflow-comparaison.webp',
       width: 1185,
       height: 800,

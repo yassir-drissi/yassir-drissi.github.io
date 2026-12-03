@@ -42,6 +42,15 @@ export const alzheimer: Project = {
   links: {},
   images: [
     {
+      src: '/images/projets/detection-alzheimer-irm-cover.webp',
+      width: 1600,
+      height: 900,
+      alt: {
+        fr: "Visuel de présentation : DÉTECTION D'ALZHEIMER (IRM augmentées, Courbes d'apprentissage, Matrice de confusion)",
+        en: "Project overview visual: DÉTECTION D'ALZHEIMER (screens: IRM augmentées, Courbes d'apprentissage, Matrice de confusion)",
+      },
+    },
+    {
       src: '/images/projets/alzheimer-echantillons.webp',
       width: 1600,
       height: 650,
@@ -170,6 +179,15 @@ export const crimewatch: Project = {
   links: {},
   images: [
     {
+      src: '/images/projets/crimewatch-cover.webp',
+      width: 1600,
+      height: 900,
+      alt: {
+        fr: "Visuel de présentation : CRIMEWATCH (Carte des incidents, Alertes, Comparaison des villes)",
+        en: "Project overview visual: CRIMEWATCH (screens: Carte des incidents, Alertes, Comparaison des villes)",
+      },
+    },
+    {
       src: '/images/projets/crimewatch-carte.webp',
       width: 1600,
       height: 900,
@@ -274,6 +292,15 @@ export const raceflow: Project = {
   links: {},
   images: [
     {
+      src: '/images/projets/raceflow-cover.webp',
+      width: 1600,
+      height: 900,
+      alt: {
+        fr: "Visuel de présentation : RACEFLOW (Statistiques des pilotes par saison)",
+        en: "Project overview visual: RACEFLOW (screens: Statistiques des pilotes par saison)",
+      },
+    },
+    {
       src: '/images/projets/raceflow-pilotes.webp',
       width: 1160,
       height: 531,
@@ -363,6 +390,15 @@ export const meteo: Project = {
   stack: ['Python', 'pandas', 'Airflow', 'Medallion', 'OpenWeather API', 'Chart.js'],
   links: {},
   images: [
+    {
+      src: '/images/projets/pipeline-meteo-maroc-cover.webp',
+      width: 1600,
+      height: 900,
+      alt: {
+        fr: "Visuel de présentation : MÉTÉO MAROC (Meilleure destination du jour, Scores & sous-scores)",
+        en: "Project overview visual: MÉTÉO MAROC (screens: Meilleure destination du jour, Scores & sous-scores)",
+      },
+    },
     {
       src: '/images/projets/meteo-dashboard.webp',
       width: 1440,

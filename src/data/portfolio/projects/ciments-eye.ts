@@ -40,6 +40,15 @@ export const project: Project = {
   },
   images: [
     {
+      src: '/images/projets/ciments-eye-cover.webp',
+      width: 1600,
+      height: 900,
+      alt: {
+        fr: "Visuel de présentation : CIMENT'S EYE (Détection en direct, Historique des alertes, Détection des EPI)",
+        en: "Project overview visual: CIMENT'S EYE (screens: Détection en direct, Historique des alertes, Détection des EPI)",
+      },
+    },
+    {
       src: '/images/projets/ciments-eye-alertes.webp',
       width: 1600,
       height: 680,

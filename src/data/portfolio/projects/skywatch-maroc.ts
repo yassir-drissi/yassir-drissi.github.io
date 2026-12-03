@@ -26,6 +26,15 @@ export const project: Project = {
   links: { code: 'https://github.com/yassir-drissi/skywatch-maroc' },
   images: [
     {
+      src: '/images/projets/skywatch-maroc-cover.webp',
+      width: 1600,
+      height: 900,
+      alt: {
+        fr: "Visuel de présentation : SKYWATCH MAROC (Topics Kafka, Messages flights.alerts)",
+        en: "Project overview visual: SKYWATCH MAROC (screens: Topics Kafka, Messages flights.alerts)",
+      },
+    },
+    {
       src: '/images/projets/skywatch-topics.webp',
       width: 1600,
       height: 330,

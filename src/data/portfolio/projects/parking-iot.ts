@@ -24,6 +24,15 @@ export const project: Project = {
   links: { code: 'https://github.com/yassir-drissi/Parking_Projet' },
   images: [
     {
+      src: '/images/projets/parking-iot-cover.webp',
+      width: 1600,
+      height: 900,
+      alt: {
+        fr: "Visuel de présentation : SMART PARKING IOT (Tableau de bord, Simulation Wokwi)",
+        en: "Project overview visual: SMART PARKING IOT (screens: Tableau de bord, Simulation Wokwi)",
+      },
+    },
+    {
       src: '/images/projets/parking-dashboard.webp',
       width: 1600,
       height: 778,

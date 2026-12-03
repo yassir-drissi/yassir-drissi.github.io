@@ -27,6 +27,15 @@ export const project: Project = {
   stack: ['Python', 'FastAPI', 'LangGraph', 'Ollama', 'SQLite', 'React', 'TypeScript', 'Tailwind CSS', 'pytest'],
   images: [
     {
+      src: '/images/projets/agent-conversationnel-outils-cover.webp',
+      width: 1600,
+      height: 900,
+      alt: {
+        fr: "Visuel de présentation : AGENT CONVERSATIONNEL (Conversation & trace des outils, Évaluation : ReAct contre plan)",
+        en: "Project overview visual: AGENT CONVERSATIONNEL (screens: Conversation & trace des outils, Évaluation : ReAct contre plan)",
+      },
+    },
+    {
       src: '/images/projets/agent-conversation.webp',
       width: 1280,
       height: 631,

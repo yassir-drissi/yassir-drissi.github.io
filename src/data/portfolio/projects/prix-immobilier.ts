@@ -33,6 +33,15 @@ export const project: Project = {
   links: { code: 'https://github.com/yassir-drissi/prediction-prix-immobilier' },
   images: [
     {
+      src: '/images/projets/estimation-prix-immobilier-cover.webp',
+      width: 1600,
+      height: 900,
+      alt: {
+        fr: "Visuel de présentation : ESTIMATION IMMOBILIÈRE (Estimer un prix, Tableau de bord)",
+        en: "Project overview visual: ESTIMATION IMMOBILIÈRE (screens: Estimer un prix, Tableau de bord)",
+      },
+    },
+    {
       src: '/images/projets/immo-estimation.webp',
       width: 1918,
       height: 949,

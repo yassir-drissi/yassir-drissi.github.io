@@ -28,6 +28,15 @@ export const project: Project = {
   links: {},
   images: [
     {
+      src: '/images/projets/risque-longevite-cover.webp',
+      width: 1600,
+      height: 900,
+      alt: {
+        fr: "Visuel de présentation : RISQUE DE LONGÉVITÉ (Impact sur les provisions, Projections 2030–2060)",
+        en: "Project overview visual: RISQUE DE LONGÉVITÉ (screens: Impact sur les provisions, Projections 2030–2060)",
+      },
+    },
+    {
       src: '/images/projets/longevite-provisions.webp',
       width: 1600,
       height: 793,

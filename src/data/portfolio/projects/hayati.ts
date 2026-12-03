@@ -32,6 +32,15 @@ export const project: Project = {
   },
   images: [
     {
+      src: '/images/projets/hayati-cover.webp',
+      width: 1600,
+      height: 900,
+      alt: {
+        fr: "Visuel de présentation : HAYATI (Application web, Version mobile)",
+        en: "Project overview visual: HAYATI (screens: Application web, Version mobile)",
+      },
+    },
+    {
       src: '/images/projets/hayati-accueil.webp',
       width: 1440,
       height: 900,
